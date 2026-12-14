@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  
+<title>AI Search in Puerto Rico: Will ChatGPT and Google Recommend You?</title>
+<meta name="description" content="How AI Mode, ChatGPT and WhatsApp agents change how Puerto Rico customers find businesses in Spanish and English, with sourced data and a 30-day plan." />
+<meta name="author" content="Eye To Ad Media" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<link rel="canonical" href="https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/" />
+<meta name="geo.region" content="PR" /><meta name="geo.placename" content="Puerto Rico" />
+<meta property="og:type" content="article" /><meta property="og:title" content="AI Search in Puerto Rico: Will ChatGPT and Google Recommend You?" /><meta property="og:description" content="How AI Mode, ChatGPT and WhatsApp agents change how Puerto Rico customers find businesses in Spanish and English, with sourced data and a 30-day plan." />
+<meta property="og:url" content="https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/" /><meta property="og:locale" content="en_US" /><meta property="og:locale:alternate" content="es_PR" /><meta property="og:site_name" content="puertorico-seo.com" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="AI Search in Puerto Rico: Will ChatGPT and Google Recommend You?" /><meta name="twitter:description" content="How AI Mode, ChatGPT and WhatsApp agents change how Puerto Rico customers find businesses in Spanish and English, with sourced data and a 30-day plan." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700&display=swap" rel="stylesheet" />
+<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+<style>
+    /* ===== DESIGN SYSTEM ===== */
+    :root {
+      --pr-red: #CE1126;
+      --pr-blue: #0A3161;
+      --pr-white: #FAFAF7;
+      --pr-gold: #F4A900;
+      --pr-teal: #00A99D;
+      --pr-dark: #0D1117;
+      --pr-mid: #1a2332;
+      --pr-text: #E8EDF3;
+      --pr-muted: #8B9BB4;
+      --pr-card: rgba(255,255,255,0.04);
+      --pr-border: rgba(255,255,255,0.08);
+      --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--pr-dark);
+      color: var(--pr-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ===== ANIMATED BACKGROUND ===== */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 20% 10%, rgba(10,49,97,0.35) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 80% at 85% 90%, rgba(206,17,38,0.2) 0%, transparent 55%),
+        radial-gradient(ellipse 50% 50% at 50% 50%, rgba(0,169,157,0.08) 0%, transparent 70%);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(60deg, transparent, transparent 80px, rgba(255,255,255,0.012) 80px, rgba(255,255,255,0.012) 81px),
+        repeating-linear-gradient(-60deg, transparent, transparent 80px, rgba(255,255,255,0.012) 80px, rgba(255,255,255,0.012) 81px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    * { position: relative; z-index: 1; }
+
+    /* ===== LAYOUT ===== */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .section-sm { padding: 48px 0; }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; line-height: 1.15; }
+    h1 { font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -0.02em; }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); letter-spacing: -0.01em; }
+    h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
+    p { color: var(--pr-muted); font-size: 1.05rem; }
+    p strong { color: var(--pr-text); }
+
+    .text-gradient {
+      background: linear-gradient(135deg, var(--pr-gold) 0%, var(--pr-red) 50%, var(--pr-blue) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .text-teal { color: var(--pr-teal); }
+    .text-gold { color: var(--pr-gold); }
+    .text-red { color: var(--pr-red); }
+    .text-center { text-align: center; }
+
+    /* ===== LANGUAGE TOGGLE ===== */
+    .lang-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(13,17,23,0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--pr-border);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lang-logo {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--pr-white);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-logo .logo-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--pr-red);
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.7; }
+    }
+
+    .lang-toggle {
+      display: flex; gap: 4px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50px;
+      padding: 4px;
+    }
+
+    .lang-btn {
+      border: none; border-radius: 50px;
+      padding: 6px 18px;
+      font-family: var(--font-body);
+      font-weight: 700; font-size: 0.8rem;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      cursor: pointer; transition: var(--transition);
+      background: transparent; color: var(--pr-muted);
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--pr-red), #a00d1f);
+      color: white;
+      box-shadow: 0 2px 12px rgba(206,17,38,0.4);
+    }
+
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: var(--pr-muted); text-decoration: none; font-size: 0.875rem; font-weight: 500; transition: color var(--transition); }
+    .nav-links a:hover { color: var(--pr-white); }
+
+    /* ===== HERO ===== */
+    .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 80px; overflow: hidden; }
+
+    .hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(244,169,0,0.12);
+      border: 1px solid rgba(244,169,0,0.25);
+      border-radius: 50px; padding: 6px 16px;
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--pr-gold); margin-bottom: 24px;
+    }
+
+    .hero h1 { margin-bottom: 20px; }
+    .hero h1 em { font-style: italic; font-weight: 300; color: var(--pr-muted); }
+
+    .hero-sub { font-size: 1.15rem; margin-bottom: 36px; max-width: 480px; }
+
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 48px; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      border-radius: 50px; padding: 14px 28px;
+      font-family: var(--font-body); font-weight: 700; font-size: 0.95rem;
+      cursor: pointer; transition: var(--transition); text-decoration: none; border: none;
+    }
+
+    .btn-primary { background: linear-gradient(135deg, var(--pr-red) 0%, #a00d1f 100%); color: white; box-shadow: 0 4px 24px rgba(206,17,38,0.35); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(206,17,38,0.5); }
+
+    .btn-secondary { background: rgba(255,255,255,0.06); color: var(--pr-text); border: 1px solid var(--pr-border); }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); transform: translateY(-2px); }
+
+    .btn-teal { background: linear-gradient(135deg, var(--pr-teal) 0%, #007a75 100%); color: white; box-shadow: 0 4px 24px rgba(0,169,157,0.3); }
+    .btn-teal:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,169,157,0.45); }
+
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+    .hero-stat { background: var(--pr-card); border: 1px solid var(--pr-border); border-radius: var(--radius); padding: 20px; text-align: center; }
+    .hero-stat-num { font-family: var(--font-display); font-size: 2rem; font-weight: 900; color: var(--pr-white); display: block; }
+    .hero-stat-label { font-size: 0.78rem; color: var(--pr-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+    /* ===== PR FLAG SVG ART ===== */
+    .hero-visual { display: flex; justify-content: center; align-items: center; }
+    .pr-art { width: 100%; max-width: 480px; filter: drop-shadow(0 0 60px rgba(206,17,38,0.2)); animation: float 6s ease-in-out infinite; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* ===== SECTION LABELS ===== */
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--pr-teal); margin-bottom: 14px;
+    }
+    .section-label::before { content: ''; width: 24px; height: 2px; background: var(--pr-teal); border-radius: 2px; }
+
+    /* ===== CARDS ===== */
+    .card { background: var(--pr-card); border: 1px solid var(--pr-border); border-radius: var(--radius-lg); padding: 32px; transition: var(--transition); }
+    .card:hover { border-color: rgba(255,255,255,0.15); transform: translateY(-4px); box-shadow: 0 20px 48px rgba(0,0,0,0.3); }
+
+    .card-icon { width: 52px; height: 52px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 20px; }
+    .icon-red { background: rgba(206,17,38,0.15); }
+    .icon-blue { background: rgba(10,49,97,0.4); }
+    .icon-teal { background: rgba(0,169,157,0.15); }
+    .icon-gold { background: rgba(244,169,0,0.15); }
+
+    /* ===== GRID LAYOUTS ===== */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+
+    /* ===== CHART ===== */
+    .chart-section { background: rgba(255,255,255,0.02); border-radius: var(--radius-lg); padding: 40px; border: 1px solid var(--pr-border); }
+    .bar-chart { display: flex; flex-direction: column; gap: 18px; margin-top: 28px; }
+    .bar-row { display: flex; align-items: center; gap: 16px; }
+    .bar-label { font-size: 0.85rem; font-weight: 600; color: var(--pr-text); width: 200px; flex-shrink: 0; }
+    .bar-track { flex: 1; height: 36px; background: rgba(255,255,255,0.05); border-radius: 6px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; font-size: 0.8rem; font-weight: 700; color: white; animation: bar-grow 1.5s ease-out forwards; }
+    @keyframes bar-grow { from { width: 0 !important; } }
+    .bar-seo { background: linear-gradient(90deg, var(--pr-blue), var(--pr-teal)); }
+    .bar-ai { background: linear-gradient(90deg, var(--pr-red), var(--pr-gold)); }
+    .bar-social { background: linear-gradient(90deg, #6c47d4, #a855f7); }
+    .bar-print { background: linear-gradient(90deg, #4a5568, #718096); }
+    .bar-ppc { background: linear-gradient(90deg, #1d6a3d, #2d9d5c); }
+
+    /* RING CHARTS */
+    .ring-charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+    .ring-item { text-align: center; }
+    .ring-svg { width: 120px; height: 120px; transform: rotate(-90deg); }
+    .ring-track { fill: none; stroke: rgba(255,255,255,0.06); stroke-width: 12; }
+    .ring-fill { fill: none; stroke-width: 12; stroke-linecap: round; stroke-dasharray: 283; stroke-dashoffset: 283; animation: ring-draw 2s ease-out 0.5s forwards; }
+    @keyframes ring-draw { to { stroke-dashoffset: var(--ring-offset); } }
+    .ring-label { font-family: var(--font-display); font-size: 1.8rem; font-weight: 900; color: var(--pr-white); margin-top: -8px; display: block; }
+    .ring-desc { font-size: 0.82rem; color: var(--pr-muted); margin-top: 8px; }
+
+    /* COMPARISON TABLE */
+    .compare-table { width: 100%; border-collapse: collapse; margin-top: 28px; }
+    .compare-table th { background: rgba(255,255,255,0.04); padding: 14px 20px; text-align: left; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pr-muted); border-bottom: 1px solid var(--pr-border); }
+    .compare-table th:not(:first-child) { text-align: center; }
+    .compare-table td { padding: 16px 20px; border-bottom: 1px solid var(--pr-border); font-size: 0.95rem; color: var(--pr-text); }
+    .compare-table td:not(:first-child) { text-align: center; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:hover td { background: rgba(255,255,255,0.02); }
+    .check-yes { color: var(--pr-teal); font-size: 1.2rem; }
+    .check-no { color: var(--pr-red); opacity: 0.5; font-size: 1.2rem; }
+    .check-partial { color: var(--pr-gold); font-size: 1.2rem; }
+
+    /* ===== DIVIDER ===== */
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, var(--pr-red), var(--pr-gold), var(--pr-teal), var(--pr-blue), transparent); margin: 0; opacity: 0.4; }
+
+    /* ===== GEO ===== */
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; margin-top: 28px; }
+    .geo-chip { background: var(--pr-card); border: 1px solid var(--pr-border); border-radius: var(--radius); padding: 16px; text-align: center; transition: var(--transition); }
+    .geo-chip:hover { border-color: var(--pr-teal); background: rgba(0,169,157,0.08); }
+    .geo-chip-name { font-weight: 700; font-size: 0.9rem; color: var(--pr-text); display: block; }
+    .geo-chip-pop { font-size: 0.75rem; color: var(--pr-muted); }
+
+    /* ===== AIO TIMELINE ===== */
+    .aio-timeline { position: relative; padding-left: 32px; margin-top: 32px; }
+    .aio-timeline::before { content: ''; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(to bottom, var(--pr-teal), var(--pr-blue)); }
+    .aio-step { position: relative; margin-bottom: 32px; padding-left: 24px; }
+    .aio-step::before { content: ''; position: absolute; left: -32px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--pr-teal); border: 2px solid var(--pr-dark); box-shadow: 0 0 0 3px rgba(0,169,157,0.2); }
+    .aio-step-title { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--pr-white); margin-bottom: 6px; }
+
+    /* ===== FAQ ===== */
+    .faq-list { margin-top: 32px; }
+    .faq-item { border: 1px solid var(--pr-border); border-radius: var(--radius); margin-bottom: 12px; overflow: hidden; transition: var(--transition); }
+    .faq-item:hover { border-color: rgba(255,255,255,0.15); }
+    .faq-item.open { border-color: rgba(0,169,157,0.3); }
+    .faq-q { width: 100%; background: var(--pr-card); border: none; padding: 20px 24px; text-align: left; color: var(--pr-text); font-family: var(--font-body); font-weight: 600; font-size: 1rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: var(--transition); }
+    .faq-q:hover { background: rgba(255,255,255,0.04); }
+    .faq-item.open .faq-q { background: rgba(0,169,157,0.08); color: var(--pr-white); }
+    .faq-icon { width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.06); border: 1px solid var(--pr-border); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; line-height: 1; flex-shrink: 0; transition: var(--transition); color: var(--pr-teal); }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--pr-teal); color: white; border-color: var(--pr-teal); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1); }
+    .faq-item.open .faq-a { max-height: 500px; }
+    .faq-a-inner { padding: 0 24px 20px; color: var(--pr-muted); font-size: 0.97rem; line-height: 1.75; }
+
+    /* ===== FORM ===== */
+    .form-section { background: linear-gradient(135deg, rgba(10,49,97,0.3) 0%, rgba(206,17,38,0.1) 100%); border: 1px solid var(--pr-border); border-radius: var(--radius-lg); padding: 48px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 28px; }
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-group.full { grid-column: 1 / -1; }
+    label { font-size: 0.85rem; font-weight: 600; color: var(--pr-text); letter-spacing: 0.04em; }
+    input, textarea, select { background: rgba(255,255,255,0.05); border: 1px solid var(--pr-border); border-radius: var(--radius); padding: 14px 16px; color: var(--pr-text); font-family: var(--font-body); font-size: 0.95rem; transition: var(--transition); outline: none; }
+    input:focus, textarea:focus, select:focus { border-color: var(--pr-teal); background: rgba(0,169,157,0.05); box-shadow: 0 0 0 3px rgba(0,169,157,0.1); }
+    input::placeholder, textarea::placeholder { color: var(--pr-muted); opacity: 0.6; }
+    select option { background: var(--pr-mid); color: var(--pr-text); }
+    textarea { resize: vertical; min-height: 120px; }
+    .honey-trap { display: none !important; visibility: hidden; height: 0; }
+    .form-note { font-size: 0.8rem; color: var(--pr-muted); margin-top: 12px; text-align: center; }
+    .form-success { display: none; text-align: center; padding: 32px; background: rgba(0,169,157,0.1); border: 1px solid rgba(0,169,157,0.3); border-radius: var(--radius-lg); color: var(--pr-teal); font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; }
+
+    /* ===== SERVICE PILLS ===== */
+    .service-pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.05); border: 1px solid var(--pr-border); border-radius: 50px; padding: 8px 18px; font-size: 0.85rem; font-weight: 600; color: var(--pr-text); margin: 6px; transition: var(--transition); }
+    .service-pill:hover { background: rgba(0,169,157,0.1); border-color: var(--pr-teal); color: var(--pr-teal); }
+
+    /* ===== SISTER SITES ===== */
+    .sister-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 32px; }
+    .sister-card { background: var(--pr-card); border: 1px solid var(--pr-border); border-radius: var(--radius-lg); padding: 28px; text-decoration: none; display: block; transition: var(--transition); }
+    .sister-card:hover { border-color: var(--pr-gold); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
+    .sister-card-flag { font-size: 2rem; margin-bottom: 14px; }
+    .sister-card-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--pr-white); margin-bottom: 8px; }
+    .sister-card-desc { font-size: 0.88rem; color: var(--pr-muted); }
+    .sister-card-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; font-size: 0.85rem; font-weight: 700; color: var(--pr-gold); }
+
+    /* ===== FOOTER ===== */
+    footer { background: rgba(0,0,0,0.4); border-top: 1px solid var(--pr-border); padding: 48px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+    .footer-brand-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 900; color: var(--pr-white); margin-bottom: 12px; }
+    .footer-tagline { font-size: 0.88rem; color: var(--pr-muted); max-width: 280px; }
+    .footer-col-title { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pr-muted); margin-bottom: 16px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { color: var(--pr-muted); text-decoration: none; font-size: 0.9rem; transition: color var(--transition); }
+    .footer-links a:hover { color: var(--pr-teal); }
+    .footer-bottom { border-top: 1px solid var(--pr-border); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: var(--pr-muted); }
+
+    /* ===== PROCESS ===== */
+    .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; position: relative; }
+    .process-steps::before { content: ''; position: absolute; top: 28px; left: 10%; right: 10%; height: 2px; background: linear-gradient(90deg, var(--pr-red), var(--pr-gold), var(--pr-teal), var(--pr-blue)); z-index: 0; }
+    .process-step { text-align: center; position: relative; z-index: 1; }
+    .process-num { width: 56px; height: 56px; border-radius: 50%; background: var(--pr-dark); border: 2px solid var(--pr-border); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 900; font-size: 1.3rem; color: var(--pr-gold); margin: 0 auto 20px; }
+    .process-step-title { font-weight: 700; font-size: 0.95rem; color: var(--pr-white); margin-bottom: 8px; }
+    .process-step p { font-size: 0.85rem; }
+
+    /* ===== HIGHLIGHT BOX ===== */
+    .highlight-box { background: linear-gradient(135deg, rgba(10,49,97,0.5), rgba(0,169,157,0.1)); border: 1px solid rgba(0,169,157,0.25); border-left: 4px solid var(--pr-teal); border-radius: var(--radius); padding: 24px 28px; margin: 28px 0; }
+    .highlight-box p { color: var(--pr-text); }
+
+    /* ===== TICKER ===== */
+    .ticker-wrap { overflow: hidden; background: linear-gradient(90deg, var(--pr-red), #a00d1f); padding: 12px 0; }
+    .ticker-inner { display: flex; gap: 48px; animation: ticker-scroll 30s linear infinite; width: max-content; }
+    @keyframes ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .ticker-item { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.9); white-space: nowrap; display: flex; align-items: center; gap: 12px; }
+    .ticker-item::after { content: '✦'; opacity: 0.5; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { order: -1; }
+      .pr-art { max-width: 320px; }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .ring-charts { grid-template-columns: 1fr 1fr; }
+      .process-steps { grid-template-columns: 1fr 1fr; }
+      .process-steps::before { display: none; }
+      .bar-label { width: 130px; font-size: 0.78rem; }
+      .nav-links { display: none; }
+      .hero-stats { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 56px 0; }
+      .form-section { padding: 28px 20px; }
+      .chart-section { padding: 24px 16px; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .ring-charts { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: 1fr; }
+    }
+  </style>
+<style>
+.fig{background:#fff;border:1px solid var(--figline);border-radius:12px;padding:16px 16px 12px;margin:26px 0}
+.fig h3{margin:0 0 4px!important;font-size:1.05rem!important;color:var(--figink)!important}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{font-size:.84rem;line-height:1.5;color:var(--figmuted);margin-top:8px}
+.fig figcaption a{color:var(--figlink)}
+.fig text{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+.fig .bar,.fig .col{transform-box:fill-box}
+.fig .bar{transform-origin:left center;animation:growx 1.1s cubic-bezier(.2,.7,.2,1) both}
+.fig .col{transform-origin:center bottom;animation:growy 1.1s cubic-bezier(.2,.7,.2,1) both}
+.fig .draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2s ease forwards}
+@keyframes growx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes growy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0}
+.tile{background:#fff;border:1px solid var(--figline);border-radius:12px;padding:14px 14px 12px}
+.tile b{display:block;font-size:1.9rem;line-height:1.1;color:var(--tilecolor);font-weight:800;font-variant-numeric:tabular-nums}
+.tile span{display:block;font-size:.88rem;line-height:1.4;color:var(--figmuted);margin-top:4px}
+.tile a{color:var(--figlink);font-size:.8rem}
+@media (prefers-reduced-motion:reduce){.fig .bar,.fig .col,.fig .draw{animation:none!important;stroke-dashoffset:0!important}}
+
+:root{--figline:#dbe3ec;--figink:#0A3161;--figmuted:#4b5a6b;--figlink:#0A3161;--tilecolor:#CE1126}
+body.lt{background:#0D1117}
+.art{padding:92px 0 56px;color:#18222f}
+.art .wrap{max-width:820px;margin:0 auto;padding:0 18px}
+.art .band{padding:8px 0 22px}
+.art .crumbs{font-size:.85rem;color:#9fb0c6;margin-bottom:8px}
+.art .crumbs a{color:#7fe3da}
+.art h1{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.12;color:#fff;margin:0 0 12px;letter-spacing:-.01em}
+.art .meta{font-size:.88rem;color:#9fb0c6;margin:0 0 14px}
+.art .callrow{display:flex;gap:10px;flex-wrap:wrap}
+.art .cbtn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:8px;font-weight:700;text-decoration:none;font-size:.98rem;border:2px solid transparent}
+.art .cbtn.red{background:#CE1126;color:#fff}
+.art .cbtn.ghost{border-color:#7fe3da;color:#7fe3da;background:transparent}
+.art .card{background:#fff;border-radius:14px;padding:26px 24px 30px;box-shadow:0 14px 44px rgba(0,0,0,.35)}
+.art .card h2{font-family:var(--font-display);font-weight:800;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.2;color:#0A3161;margin:34px 0 10px}
+.art .card h2:first-child{margin-top:0}
+.art .card h3{font-size:1.08rem;color:#0A3161;margin:20px 0 6px}
+.art .card p,.art .card li{font-size:1.04rem;line-height:1.72;color:#243244;margin:0 0 14px}
+.art .card li{margin:0 0 8px}
+.art .card ul,.art .card ol{padding-left:22px;margin:0 0 16px}
+.art .card strong{color:#10233b}
+.art .card .cta strong{color:#fff}
+.art .card a{color:#0A3161;text-decoration:underline;text-underline-offset:2px}
+.art .card a:hover{color:#CE1126}
+.art .qa-box{background:#eef6ff;border:1px solid #cfe1f5;border-left:5px solid #CE1126;border-radius:10px;padding:16px 18px;margin:0 0 24px}
+.art .qa-box p{margin:0;font-size:1.06rem;color:#10233b}
+.art .es-box{background:#fff8e6;border:1px solid #f1dca0;border-left:5px solid #F4A900;border-radius:10px;padding:16px 18px;margin:22px 0}
+.art .es-box p{margin:0 0 8px}
+.art .es-box p:last-child{margin:0}
+.art table{width:100%;border-collapse:collapse;margin:14px 0 20px;font-size:.95rem}
+.art th,.art td{text-align:left;padding:9px 10px;border-bottom:1px solid #dbe3ec;vertical-align:top;color:#243244}
+.art th{background:#eef3f9;color:#0A3161}
+.tblw{overflow-x:auto}
+.art details.faq{border:1px solid #dbe3ec;border-radius:10px;padding:12px 16px;margin:0 0 10px;background:#f8fafd}
+.art details.faq summary{cursor:pointer;font-weight:700;color:#0A3161;font-size:1.02rem}
+.art details.faq p{margin:10px 0 0}
+.art .src{font-size:.88rem}
+.art .src li{font-size:.9rem;word-break:break-word}
+.art .cta{margin:34px 0 0;padding:22px;border-radius:12px;background:linear-gradient(135deg,#0A3161,#12467f);color:#fff}
+.art .card .cta h2,.art .card .cta h3{color:#fff;margin:0 0 8px}
+.art .card .cta p{color:#e6eefb}
+.art .card .cta a{color:#fff}
+.lead label{display:block;font-size:.85rem;font-weight:600;margin:0 0 4px;color:#e6eefb}
+.lead input,.lead textarea{width:100%;padding:11px 12px;border-radius:8px;border:1px solid #b9c7d8;font:inherit;font-size:1rem;color:#111;background:#fff}
+.lead .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lead .fld{margin:0 0 12px}
+.lead .sub{background:#CE1126;color:#fff;border:0;border-radius:8px;padding:13px 22px;font-weight:700;font-size:1rem;cursor:pointer}
+.lead .sub[disabled]{opacity:.7}
+.lead .hp{position:absolute!important;left:-9999px!important;height:0;width:0;overflow:hidden}
+.lead [data-lead-err]{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:#fff1f1;color:#9b1c1c;font-weight:600;font-size:.95rem}
+.lead-ok{background:#e9f9ef;color:#14532d;border-radius:10px;padding:16px 18px;font-weight:600}
+.et-heart{display:flex;justify-content:center;align-items:center;gap:8px;padding:12px 12px 18px;font-size:.85rem;background:#0D1117;color:#8B9BB4}
+.et-heart a{color:#cfd8e6;text-decoration:none}
+.et-heart a:hover{text-decoration:underline}
+.et-h{color:#ff2d55;font-size:1.05rem;display:inline-block;animation:etbeat 1.4s ease-in-out infinite}
+@keyframes etbeat{0%,100%{transform:scale(1)}20%{transform:scale(1.28)}40%{transform:scale(1)}60%{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.et-h{animation:none}}
+@media (max-width:640px){.art{padding-top:84px}.art .card{padding:20px 16px 26px;border-radius:12px}.lead .row2{grid-template-columns:1fr}}
+</style>
+<style id="logo-280">.lang-logo{font-size:1.66rem}.pr-menu{display:none}@media(max-width:900px){.lang-logo{font-size:1.12rem;white-space:nowrap}.lang-bar{padding:10px 14px;gap:10px}.pr-menu{display:inline-flex;align-items:center;gap:6px;margin-left:auto;background:transparent;border:1px solid var(--pr-border);color:var(--pr-white);font:700 .9rem var(--font-body);padding:8px 12px;border-radius:10px;cursor:pointer}.lang-bar.open .nav-links{display:flex!important;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(13,17,23,.98);padding:14px 24px 18px;gap:4px;border-bottom:1px solid var(--pr-border)}.lang-bar.open .nav-links a{display:block;padding:10px 0;font-size:1rem;color:var(--pr-white)}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/#webpage", "url": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/", "name": "AI Search in Puerto Rico: Will ChatGPT and Google Recommend You?", "description": "How AI Mode, ChatGPT and WhatsApp agents change how Puerto Rico customers find businesses in Spanish and English, with sourced data and a 30-day plan.", "inLanguage": "en", "breadcrumb": {"@id": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".qa-box"]}}, {"@type": "Article", "@id": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/#article", "headline": "Will ChatGPT and Google AI Mode recommend your Puerto Rico business?", "description": "How AI Mode, ChatGPT and WhatsApp agents change how Puerto Rico customers find businesses in Spanish and English, with sourced data and a 30-day plan.", "inLanguage": "en", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": {"@id": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/#webpage"}, "author": {"@type": "Organization", "name": "Eye To Ad Media", "url": "https://eyetoad.com/"}, "publisher": {"@type": "Organization", "name": "Eye To Ad Media", "url": "https://eyetoad.com/"}}, {"@type": "BreadcrumbList", "@id": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/"}, {"@type": "ListItem", "position": 2, "name": "AI search in Puerto Rico", "item": "https://puertorico-seo.com/blog/ai-search-puerto-rico-businesses/"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does Google AI Mode work in Spanish in Puerto Rico?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google announced on September 23, 2025 that AI Mode was rolling out globally in Spanish, and earlier in August 2025 it expanded to more than 180 countries and territories in English. Availability changes, so check Google’s own help page for the current list."}}, {"@type": "Question", "name": "Do Puerto Rico customers really use WhatsApp to contact businesses?", "acceptedAnswer": {"@type": "Answer", "text": "The most recent island-wide figure we could find is a January 2021 survey reported by Banco Popular’s blog, which put WhatsApp use at 59% of respondents. That is dated, so treat it as a floor and not a current number. The practical point stands: if your customers already text you, answer them where they are."}}, {"@type": "Question", "name": "Will an AI chatbot on my site replace my staff?", "acceptedAnswer": {"@type": "Answer", "text": "It should not. A good agent answers repeat questions (hours, parking, prices, availability, directions) in Spanish and English at any hour, captures the lead and hands off to a person for anything that needs judgment. Build it on approved facts and review the conversations."}}, {"@type": "Question", "name": "How do I know if AI assistants mention my business?", "acceptedAnswer": {"@type": "Answer", "text": "Ask the questions your customers ask, in both languages, in ChatGPT, Gemini, Perplexity and Google AI Mode, and write down which businesses are named and which sources are cited. Repeat monthly. Our free review includes this check."}}, {"@type": "Question", "name": "Should I block AI crawlers?", "acceptedAnswer": {"@type": "Answer", "text": "If you want to be recommended, no. Blocking assistants from reading your site removes you from the answers. Allow them in robots.txt, keep your facts consistent and publish clear, quotable answers."}}, {"@type": "Question", "name": "Is this different for Act 60 and relocation businesses?", "acceptedAnswer": {"@type": "Answer", "text": "The mechanics are the same, but the audience searches mostly in English and researches for months. See our guide on marketing to Act 60 relocators."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGYDGTKH7C"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JGYDGTKH7C');</script>
+<script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+
+</head>
+<body class="lt">
+
+<nav class="lang-bar" role="navigation" aria-label="Primary navigation">
+  <a href="/" class="lang-logo"><span class="logo-dot"></span><span>puertorico-<span style="color:var(--pr-red)">seo</span>.com</span></a>
+  <button type="button" class="pr-menu" aria-expanded="false" aria-controls="prNav" aria-label="Open menu">&#9776;</button>
+  <ul class="nav-links" id="prNav">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/hospitality-seo-puerto-rico/">Hotel &amp; Tour SEO</a></li>
+    <li><a href="/#guides">Guides</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+</nav>
+<main class="art"><div class="wrap"><div class="band"><p class="crumbs"><a href="/">Home</a> / Guide</p><h1>Will ChatGPT and Google AI Mode recommend your Puerto Rico business?</h1><p class="meta">Updated December 14, 2026 &middot; By Eye To Ad Media &middot; Every figure below links to its source</p><div class="callrow"><a class="cbtn red" href="tel:+18004818638">Call 1-800-481-8638</a><a class="cbtn ghost" href="#contact-ai">Free review</a></div></div><article class="card">
+<div class="qa-box"><p><strong>Quick answer:</strong> Yes, AI assistants can recommend your Puerto Rico business, but only if your facts are consistent, your pages answer real questions in the right language and your contact path works on a phone. Pew Research found that people click far less when Google shows an AI summary (8% of visits versus 15%), so being named inside the answer now matters as much as ranking beneath it.</p></div>
+<h2>What changed, in plain terms</h2>
+<p>For twenty years the job was to rank on a page of ten blue links. Now many searches start with a written answer. In July 2025, Pew Research Center analyzed the browsing of 900 U.S. adults and found that when a Google results page included an AI summary, users clicked a traditional result on <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">8% of visits, compared with 15% when there was no summary</a>. They clicked a link inside the summary on just 1% of visits, and 18% of the searches in the study produced an AI summary at all.</p>
+<figure class="fig"><h3>Clicks on a regular search result, with and without a Google AI summary</h3><svg viewBox="0 0 640 218" role="img" aria-label="Bar chart: users clicked a regular result on 15 percent of visits without an AI summary, 8 percent with an AI summary, and clicked a link inside the summary on 1 percent of visits."><title>Clicks on a regular search result, with and without a Google AI summary</title><text x="0" y="28" font-size="22" fill="#1b2a3a" font-weight="600">No AI summary on the page</text><rect class="bar" style="animation-delay:0.00s" x="0" y="38" width="322.5" height="24" rx="4" fill="#00A99D"/><text x="332.5" y="58" font-size="26" font-weight="800" fill="#1b2a3a">15%</text><text x="0" y="98" font-size="22" fill="#1b2a3a" font-weight="600">AI summary on the page</text><rect class="bar" style="animation-delay:0.12s" x="0" y="108" width="172.0" height="24" rx="4" fill="#CE1126"/><text x="182.0" y="128" font-size="26" font-weight="800" fill="#1b2a3a">8%</text><text x="0" y="168" font-size="22" fill="#1b2a3a" font-weight="600">Link inside the AI summary</text><rect class="bar" style="animation-delay:0.24s" x="0" y="178" width="21.5" height="24" rx="4" fill="#F4A900"/><text x="31.5" y="198" font-size="26" font-weight="800" fill="#1b2a3a">1%</text></svg><figcaption>Source: <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">Pew Research Center, July 22, 2025</a>; browsing data from 900 U.S. adults, March 2025. Percent of visits that included a click.</figcaption></figure>
+<p>That is a U.S. study, so do not read it as a Puerto Rico measurement. But Puerto Rico searches run on the same Google, and the same AI features are arriving here. In August 2025 Google said AI Mode was expanding to <a href="https://blog.google/products/search/ai-mode-agentic-personalized/" target="_blank" rel="noopener">more than 180 new countries and territories in English</a>; in September 2025 it announced AI Mode was <a href="https://blog.google/products-and-platforms/products/search/ai-mode-spanish/" target="_blank" rel="noopener">rolling out globally in Spanish</a>. Both of Puerto Rico&rsquo;s working languages are now supported by AI Mode.</p>
+<h2>Three audiences, three kinds of AI search</h2>
+<h3>Visitors from the mainland</h3>
+<p>They plan in English, often with an assistant doing the first draft: where to stay, what to eat, which tour is worth it. Phocuswright reports that about half of U.S. travelers use AI for trip planning, though few book inside the assistant; hotels, flights and rentals are still booked on <a href="https://www.phocuswire.com/news/technology/after-surge-travelers-keep-using-ai-but-stop-checkout" target="_blank" rel="noopener">OTAs and direct sites</a>. In other words, the assistant builds the shortlist and your website closes the sale. For hotels, villas and tours we cover this in detail on our <a href="/hospitality-seo-puerto-rico/">hotel, villa and tour SEO</a> page.</p>
+<h3>Residents</h3>
+<p>Puerto Rico is highly connected. DataReportal counts 2.87 million internet users on an island of 3.23 million people (88.9%), and 76.7% of households have a broadband subscription according to the Census Bureau, up from 56.2% five years earlier. Residents search for plumbers, dentists, restaurants and repair shops mostly in Spanish, on phones, and often in the middle of a problem. They ask in short sentences, and Spanglish is normal.</p>
+<figure class="fig"><h3>How connected is Puerto Rico?</h3><svg viewBox="0 0 640 218" role="img" aria-label="Bar chart: 88.9 percent internet penetration, 75.5 percent social media identities relative to population, and 76.7 percent of households with broadband subscriptions in Puerto Rico."><title>How connected is Puerto Rico?</title><text x="0" y="28" font-size="20" fill="#1b2a3a" font-weight="600">Residents using the internet (Oct 2025)</text><rect class="bar" style="animation-delay:0.00s" x="0" y="38" width="382.3" height="24" rx="4" fill="#0A3161"/><text x="392.3" y="58" font-size="26" font-weight="800" fill="#1b2a3a">88.9%</text><text x="0" y="98" font-size="20" fill="#1b2a3a" font-weight="600">Social media user identities vs population</text><rect class="bar" style="animation-delay:0.12s" x="0" y="108" width="324.6" height="24" rx="4" fill="#00A99D"/><text x="334.6" y="128" font-size="26" font-weight="800" fill="#1b2a3a">75.5%</text><text x="0" y="168" font-size="20" fill="#1b2a3a" font-weight="600">Households with broadband (2019-2023 ACS)</text><rect class="bar" style="animation-delay:0.24s" x="0" y="178" width="329.8" height="24" rx="4" fill="#F4A900"/><text x="339.8" y="198" font-size="26" font-weight="800" fill="#1b2a3a">76.7%</text></svg><figcaption>Sources: <a href="https://datareportal.com/reports/digital-2026-puerto-rico" target="_blank" rel="noopener">DataReportal, Digital 2026: Puerto Rico</a> (internet and social media); <a href="https://census.gov/library/stories/2025/05/puerto-rico-community-survey.html" target="_blank" rel="noopener">U.S. Census Bureau, Puerto Rico Community Survey story</a> (broadband, up from 56.2% in 2014-2018). Social media figures are identities, which may exceed unique people.</figcaption></figure>
+<h3>Newcomers and relocators</h3>
+<p>People moving to the island, including those applying for Act 60 incentives, research everything in English first: neighborhoods, schools, healthcare, accountants, movers. They are the most AI-fluent audience of the three and the one most likely to ask an assistant to compare options. We give them their own guide: <a href="/blog/act-60-marketing-puerto-rico/">marketing to Act 60 relocators</a>.</p>
+<h2>The bilingual gap nobody is filling</h2>
+<p>Here is where most Puerto Rico websites lose. They are written in one language, often translated by a plugin, behind a toggle on a single URL. An assistant that is asked a question in Spanish looks for a Spanish page that answers it; if the only Spanish text on your site is a JavaScript toggle that swaps words after the page loads, many crawlers never see it. We explain the technical setup in our guide to <a href="/blog/spanish-or-english-keywords-puerto-rico/">Spanish or English keywords for a Puerto Rico website</a>. The short version:</p>
+<ul>
+<li>Publish Spanish and English as separate URLs with hreflang annotations, and let the toggle link between them.</li>
+<li>Write each version for its reader. Same facts, same prices, same phone number, different sentences.</li>
+<li>Put a two-sentence direct answer at the top of every important page, in that page&rsquo;s language.</li>
+<li>Answer the questions people actually ask in each language, including the ones that sound different (&ldquo;&iquest;abren los domingos?&rdquo; and &ldquo;open on Sundays?&rdquo; are different searches).</li>
+</ul>
+<div class="es-box"><p><strong>En espa&ntilde;ol, lo corto:</strong> la IA contesta en el idioma en que le preguntan y cita la p&aacute;gina que mejor responde. Si tu negocio atiende visitantes y residentes, necesitas p&aacute;ginas separadas en espa&ntilde;ol y en ingl&eacute;s, con la misma informaci&oacute;n: horario, direcci&oacute;n, precios y un n&uacute;mero de tel&eacute;fono o WhatsApp que alguien contesta. Un bot&oacute;n de traducci&oacute;n no es suficiente.</p></div>
+<h2>How an AI assistant decides who to name</h2>
+<p>Nobody outside the AI companies knows the exact recipe, and anyone who claims to is guessing. What we do know from how these systems cite sources is consistent enough to act on:</p>
+<ol>
+<li><strong>Consistent facts across the web.</strong> Your name, address, phone, hours and services should match on your site, your Google Business Profile and the directories that matter in your category. Contradictions make you harder to trust and easier to skip.</li>
+<li><strong>Pages that answer the question directly.</strong> A short, specific answer near the top is easy to quote. A long story with the answer on page three is not.</li>
+<li><strong>Structured data.</strong> LocalBusiness, Hotel, Restaurant, FAQPage and similar markup tells machines what each fact is. It does not guarantee anything, but it removes guesswork.</li>
+<li><strong>Reviews and third-party mentions.</strong> Recent reviews in the customer&rsquo;s language, local press, trade listings and tourism-board pages show that real people vouch for you.</li>
+<li><strong>Access.</strong> If your robots.txt blocks AI crawlers, or the content loads only after a script runs, you are invisible to some of them.</li>
+</ol>
+<p>That list is the core of what we call AI optimization. If you want the longer treatment, read our <a href="https://eyetoad.com/blog/google-ai-mode-local-business-guide/" target="_blank" rel="noopener">Google AI Mode guide for local businesses</a> and our overview of AI search optimization.</p>
+<h2>WhatsApp and AI agents: the other half of the answer</h2>
+<p>Getting recommended is only the first step. The customer then has to reach you, and in Puerto Rico that often means a text. A 2021 Gaither International survey reported by <a href="https://blog.popular.com/en/puerto-ricans-behave-digitally-find/" target="_blank" rel="noopener">Banco Popular&rsquo;s blog</a> found Facebook used by 64% of respondents and WhatsApp by 59%, with 25% using no mobile app at all. It is old, and usage has almost certainly grown, but it shows how central messaging is on the island. The best response time is the one that works at 9 p.m. on a Sunday, which is when a staff member is rarely at the phone.</p>
+<p>An AI agent on your website and WhatsApp can handle that first conversation in Spanish or English: confirm hours and directions, quote from your approved price list, collect the name, number and what the customer needs, and send it to you. Done well it is a receptionist who never sleeps. Done badly it invents prices and annoys people, so the agent should answer only from facts you have approved, say when it does not know, and pass anything sensitive to a person. Google has also begun testing agentic features inside AI Mode, starting with restaurant reservations for some U.S. subscribers (<a href="https://blog.google/products/search/ai-mode-agentic-personalized/" target="_blank" rel="noopener">Google, Aug 2025</a>), which suggests more booking will happen through machine-readable availability. See what we can set up in our <a href="https://eyetoad.com/ai-chatbot-for-business/" target="_blank" rel="noopener">AI chatbot for business</a> service, or ask about custom builds at <a href="https://toadcodes.com/" target="_blank" rel="noopener">Toad Codes</a>.</p>
+<h2>A 30-day plan for a Puerto Rico business</h2>
+<table><tr><th>Week</th><th>What to do</th></tr>
+<tr><td>1</td><td>Ask ChatGPT, Gemini, Perplexity and Google AI Mode the ten questions your customers ask, in Spanish and in English. Record who is named and which sites are cited.</td></tr>
+<tr><td>2</td><td>Fix your facts: Google Business Profile, hours, categories, phone, WhatsApp number, service areas. Make them identical everywhere.</td></tr>
+<tr><td>3</td><td>Rewrite your top three pages with a direct answer at the top and a short FAQ. Add structured data. Check robots.txt.</td></tr>
+<tr><td>4</td><td>Publish the Spanish or English counterparts as their own URLs. Turn on a chat or WhatsApp agent that answers from approved facts. Re-run the week-one questions.</td></tr></table>
+<h2>What to expect, honestly</h2>
+<p>AI recommendations move more slowly and less predictably than classic rankings, and nobody can promise placement. What you can control is whether the facts are right, the answers are good and the contact path works. Those same fixes help your Google rankings, your map visibility and your conversion rate, so the work pays off even where AI never mentions you. Our <a href="https://eyetoad.com/free-seo-audit/" target="_blank" rel="noopener">free SEO audit</a> is a good starting point.</p>
+<h2>Questions we hear</h2>
+<details class="faq"><summary>Does Google AI Mode work in Spanish in Puerto Rico?</summary><p>Yes. Google announced on September 23, 2025 that AI Mode was rolling out globally in Spanish, and earlier in August 2025 it expanded to more than 180 countries and territories in English. Availability changes, so check Google&rsquo;s own help page for the current list.</p></details><details class="faq"><summary>Do Puerto Rico customers really use WhatsApp to contact businesses?</summary><p>The most recent island-wide figure we could find is a January 2021 survey reported by Banco Popular&rsquo;s blog, which put WhatsApp use at 59% of respondents. That is dated, so treat it as a floor and not a current number. The practical point stands: if your customers already text you, answer them where they are.</p></details><details class="faq"><summary>Will an AI chatbot on my site replace my staff?</summary><p>It should not. A good agent answers repeat questions (hours, parking, prices, availability, directions) in Spanish and English at any hour, captures the lead and hands off to a person for anything that needs judgment. Build it on approved facts and review the conversations.</p></details><details class="faq"><summary>How do I know if AI assistants mention my business?</summary><p>Ask the questions your customers ask, in both languages, in ChatGPT, Gemini, Perplexity and Google AI Mode, and write down which businesses are named and which sources are cited. Repeat monthly. Our free review includes this check.</p></details><details class="faq"><summary>Should I block AI crawlers?</summary><p>If you want to be recommended, no. Blocking assistants from reading your site removes you from the answers. Allow them in robots.txt, keep your facts consistent and publish clear, quotable answers.</p></details><details class="faq"><summary>Is this different for Act 60 and relocation businesses?</summary><p>The mechanics are the same, but the audience searches mostly in English and researches for months. See our guide on <a href="/blog/act-60-marketing-puerto-rico/">marketing to Act 60 relocators</a>.</p></details>
+<div class="cta" data-lead-box id="contact-ai">
+<h2>Want us to run the AI check for your business?</h2><p>Send your business name and town. We will ask the questions your customers ask, in Spanish and English, and tell you what the assistants say.</p>
+<div class="lead-ok" data-lead-ok hidden>Thank you. We received your message and will reply within one business day. Prefer to talk now? Call <a href="tel:+18004818638">1-800-481-8638</a>.</div>
+<form class="lead" data-lead>
+<input type="hidden" name="js_check" class="js-check"><input type="hidden" name="_t">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label><input type="text" name="winnie" tabindex="-1" autocomplete="off"></div>
+<div class="row2"><div class="fld"><label for="n-ai">Name</label><input id="n-ai" name="name" type="text" required autocomplete="name"></div>
+<div class="fld"><label for="p-ai">Phone or WhatsApp</label><input id="p-ai" name="phone" type="tel" required autocomplete="tel"></div></div>
+<div class="fld"><label for="e-ai">Email</label><input id="e-ai" name="email" type="email" required autocomplete="email"></div>
+<div class="fld"><label for="m-ai">Your business</label><textarea id="m-ai" name="message" rows="3" required placeholder="Business name, town, and your top service"></textarea></div>
+<button class="sub" type="submit">Send</button> <a href="tel:+18004818638" style="margin-left:10px">or call 1-800-481-8638</a>
+<p data-lead-err hidden role="alert"></p>
+</form></div>
+<h2>Sources</h2>
+<ol class="src">
+<li><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">Pew Research Center: Google users are less likely to click on links when an AI summary appears</a> (Jul 22, 2025)</li>
+<li><a href="https://blog.google/products/search/ai-mode-agentic-personalized/" target="_blank" rel="noopener">Google: AI Mode in Search gets new agentic features and expands globally</a> (Aug 21, 2025)</li>
+<li><a href="https://blog.google/products-and-platforms/products/search/ai-mode-spanish/" target="_blank" rel="noopener">Google: AI Mode in Search is now available in Spanish</a> (Sep 23, 2025)</li>
+<li><a href="https://www.phocuswire.com/news/technology/after-surge-travelers-keep-using-ai-but-stop-checkout" target="_blank" rel="noopener">PhocusWire: After the surge, travelers keep using AI but stop at checkout</a> (Dec 9, 2026)</li>
+<li><a href="https://datareportal.com/reports/digital-2026-puerto-rico" target="_blank" rel="noopener">DataReportal: Digital 2026, Puerto Rico</a> (Oct 2025 data)</li>
+<li><a href="https://census.gov/library/stories/2025/05/puerto-rico-community-survey.html" target="_blank" rel="noopener">U.S. Census Bureau: Puerto Rico Community Survey</a> (May 2025)</li>
+<li><a href="https://blog.popular.com/en/puerto-ricans-behave-digitally-find/" target="_blank" rel="noopener">Banco Popular blog: How Puerto Ricans behave digitally</a> (Mar 2021, Gaither International data from Jan 2021)</li>
+</ol>
+</article></div></main>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">puertorico-<span style="color:var(--pr-red)">seo</span>.com</div>
+        <p class="footer-tagline">SEO, AI search optimization and generative engine optimization for Puerto Rico businesses. Digital marketing by Eye To Ad Media, headquartered in Denver and growing businesses worldwide.</p>
+        <div style="margin-top:20px; display:flex; gap:12px;"><span style="font-size:1.4rem;">&#127477;&#127479;</span><span style="font-size:0.8rem; color:var(--pr-muted); align-self:center;">Serving all 78 municipios</span></div>
+      </div>
+      <div><div class="footer-col-title">Services</div><ul class="footer-links">
+        <li><a href="/#services">SEO Puerto Rico</a></li><li><a href="/hospitality-seo-puerto-rico/">Hotel, villa &amp; tour SEO</a></li><li><a href="/#why-aio">AI Optimization</a></li><li><a href="/#services">Local SEO</a></li></ul></div>
+      <div><div class="footer-col-title">Guides</div><ul class="footer-links">
+        <li><a href="/blog/ai-search-puerto-rico-businesses/">AI search &amp; agents</a></li><li><a href="/blog/act-60-marketing-puerto-rico/">Act 60 marketing</a></li><li><a href="/blog/spanish-or-english-keywords-puerto-rico/">Spanish or English keywords</a></li></ul></div>
+      <div><div class="footer-col-title">Contact</div><ul class="footer-links">
+        <li><a href="tel:+18004818638">1-800-481-8638</a></li><li><a href="/#contact">Free audit request</a></li><li><a class="eml" href="#" data-a="c2FsZXM=" data-b="ZXlldG9hZC5jb20="><span>Email us</span></a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span id="footer-year"></span> puertorico-seo.com &nbsp;&middot;&nbsp; <a href="https://www.eyetoad.com" target="_blank" rel="noopener" style="color:var(--pr-muted);text-decoration:none">Digital Marketing by Eye To Ad Media</a></span><span>Puerto Rico &middot; La Isla del Encanto</span></div>
+  </div>
+</footer>
+<div class="et-heart"><span class="et-h" aria-hidden="true">&#10084;</span><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></div>
+<script>(function(){var els=document.querySelectorAll('.cu');if(!els.length)return;var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;function fmt(n,d){return d?n.toFixed(d):Math.round(n).toLocaleString('en-US');}function run(el){var to=parseFloat(el.getAttribute('data-to')),d=+(el.getAttribute('data-d')||0),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';if(rm){el.textContent=pre+fmt(to,d)+suf;return;}var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1200);var e=1-Math.pow(1-p,3);el.textContent=pre+fmt(to*e,d)+suf;if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}if(!('IntersectionObserver' in window)){return;}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target);}});},{threshold:.4});els.forEach(function(el){io.observe(el);});})();</script>
+<script>var y=document.getElementById("footer-year");if(y)y.textContent=new Date().getFullYear();</script>
+<script>(function(){var b=document.querySelector(".pr-menu"),bar=document.querySelector(".lang-bar"),ul=document.getElementById("prNav");if(!b||!bar||!ul)return;function set(o){bar.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");b.innerHTML=o?"&#10005;":"&#9776;";b.setAttribute("aria-label",o?"Close menu":"Open menu")}b.addEventListener("click",function(){set(!bar.classList.contains("open"))});ul.addEventListener("click",function(e){if(e.target.tagName==="A")set(false)})})();</script>
+<script src="/assets/lead.js" defer></script>
+</body>
+</html>

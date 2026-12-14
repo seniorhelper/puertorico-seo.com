@@ -42,7 +42,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
 
   <!-- Sitemap -->
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
@@ -61,7 +61,7 @@
       --pr-muted: #8B9BB4;
       --pr-card: rgba(255,255,255,0.04);
       --pr-border: rgba(255,255,255,0.08);
-      --font-display: 'Fraunces', Georgia, serif;
+      --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
       --font-body: 'DM Sans', system-ui, sans-serif;
       --radius: 12px;
       --radius-lg: 20px;
@@ -422,6 +422,7 @@
       .hero-stats { grid-template-columns: 1fr; }
     }
   </style>
+<style id="et-hero-fix">.text-gradient{background:linear-gradient(135deg,#F4A900 0%,#ff5a6e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero-stat-label a{text-decoration:underline;text-underline-offset:2px}@media(max-width:900px){.hero{min-height:0;padding-top:96px;padding-bottom:40px}.hero-visual{display:none}.hero-inner{gap:0}.hero-badge{display:none}.hero-sub{margin-bottom:22px}.hero-ctas{margin-bottom:28px}.hero-ctas .btn{flex:1 1 100%;justify-content:center}.hero-stat-num{font-size:1.5rem}}</style>
 <style id="logo-280">.lang-logo{font-size:1.66rem}.pr-menu{display:none}@media(max-width:900px){.lang-logo{font-size:1.12rem;white-space:nowrap}.lang-bar{padding:10px 14px;gap:10px}.pr-menu{display:inline-flex;align-items:center;gap:6px;margin-left:auto;background:transparent;border:1px solid var(--pr-border);color:var(--pr-white);font:700 .9rem var(--font-body);padding:8px 12px;border-radius:10px;cursor:pointer}.lang-bar.open .nav-links{display:flex!important;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(13,17,23,.98);padding:14px 24px 18px;gap:4px;border-bottom:1px solid var(--pr-border)}.lang-bar.open .nav-links a{display:block;padding:10px 0;font-size:1rem;color:var(--pr-white)}}</style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGYDGTKH7C"></script>
@@ -441,8 +442,9 @@
   <button type="button" class="pr-menu" aria-expanded="false" aria-controls="prNav" aria-label="Open menu">&#9776;</button>
   <ul class="nav-links" id="prNav">
     <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="/hospitality-seo-puerto-rico/" data-en="Hotel &amp; Tour SEO" data-es="SEO para Hoteles y Tours">Hotel &amp; Tour SEO</a></li>
     <li><a href="#why-aio" data-en="AIO &amp; GEO" data-es="AIO y GEO">AIO &amp; GEO</a></li>
-    <li><a href="#results" data-en="Results" data-es="Resultados">Results</a></li>
+    <li><a href="#guides" data-en="Guides" data-es="Guías">Guides</a></li>
     <li><a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
     <li><a href="#contact" data-en="Contact" data-es="Contacto">Contact</a></li>
   </ul>
@@ -490,36 +492,20 @@
           🇵🇷 <span data-en="Puerto Rico's Premier Digital Agency" data-es="Agencia Digital de Puerto Rico">Puerto Rico's Premier Digital Agency</span>
         </div>
         <h1>
-          <span data-en="Get Found on Google" data-es="Aparece en Google">Get Found on Google</span><br/>
-          <em data-en="and in AI Search" data-es="y en la Búsqueda de IA">and in AI Search</em><br/>
-          <span class="text-gradient" data-en="in Puerto Rico." data-es="en Puerto Rico.">in Puerto Rico.</span>
+          <span data-en="Puerto Rico SEO" data-es="SEO en Puerto Rico">Puerto Rico SEO</span><br/>
+          <span class="text-gradient" data-en="that gets you booked and called." data-es="que te trae llamadas y reservas.">that gets you booked and called.</span>
         </h1>
-        <p class="hero-sub" data-en="Most Puerto Rico businesses are invisible online. We change that. We combine traditional SEO with cutting-edge AI Optimization and Generative Engine Optimization to put your business in front of every customer searching — on Google, ChatGPT, Perplexity, and beyond." data-es="La mayoría de los negocios en Puerto Rico son invisibles en línea. Nosotros cambiamos eso. Combinamos SEO tradicional con Optimización de IA de vanguardia y Optimización de Motores Generativos para poner tu negocio frente a cada cliente que busca — en Google, ChatGPT, Perplexity y más.">Most Puerto Rico businesses are invisible online. We change that. We combine traditional SEO with cutting-edge AI Optimization and Generative Engine Optimization to put your business in front of every customer searching — on Google, ChatGPT, Perplexity, and beyond.</p>
+        <p class="hero-sub" data-en="Found on Google, Maps and AI search, in English and Spanish." data-es="Que te encuentren en Google, Maps y la búsqueda con IA, en español y en inglés.">Found on Google, Maps and AI search, in English and Spanish.</p>
 
         <div class="hero-ctas">
-          <a href="#contact" class="btn btn-primary">
-            <span data-en="Get a Free Audit" data-es="Auditoría Gratis">Get a Free Audit</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </a>
-          <a href="#" data-a="c2FsZXM=" data-b="ZXlldG9hZC5jb20=" class="btn btn-secondary eml">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 3h12a1 1 0 011 1v8a1 1 0 01-1 1H2a1 1 0 01-1-1V4a1 1 0 011-1zm0 0l6 5 6-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            <span data-en="Email Us" data-es="Escríbenos">Email Us</span>
-          </a>
+          <a href="tel:+18004818638" class="btn btn-primary"><span data-en="Call 1-800-481-8638" data-es="Llama al 1-800-481-8638">Call 1-800-481-8638</span></a>
+          <a href="#contact" class="btn btn-secondary"><span data-en="Get a Free Audit" data-es="Auditoría Gratis">Get a Free Audit</span></a>
         </div>
 
         <div class="hero-stats">
-          <div class="hero-stat">
-            <span class="hero-stat-num">93%</span>
-            <span class="hero-stat-label" data-en="Searches click top 3" data-es="Clics en top 3">Searches click top 3</span>
-          </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num">40%</span>
-            <span class="hero-stat-label" data-en="AI search growth YoY" data-es="Crecimiento búsqueda IA">AI search growth YoY</span>
-          </div>
-          <div class="hero-stat">
-            <span class="hero-stat-num">8×</span>
-            <span class="hero-stat-label" data-en="ROI vs paid ads avg" data-es="ROI vs anuncios pagados">ROI vs paid ads avg</span>
-          </div>
+          <div class="hero-stat"><span class="hero-stat-num">8.1M</span><span class="hero-stat-label"><a href="https://www.discoverpuertorico.com/index.php/industry/article/2026-booking-pace-shows-yoy-improvements-over-record-year-2025-when-81-million-visitors-arrived/2026-03-11" target="_blank" rel="noopener" style="color:inherit">visitors in 2025</a></span></div>
+          <div class="hero-stat"><span class="hero-stat-num">88.9%</span><span class="hero-stat-label"><a href="https://datareportal.com/reports/digital-2026-puerto-rico" target="_blank" rel="noopener" style="color:inherit">of residents online</a></span></div>
+          <div class="hero-stat"><span class="hero-stat-num">15% vs 8%</span><span class="hero-stat-label"><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener" style="color:inherit">clicks without / with an AI summary</a></span></div>
         </div>
       </div>
 
@@ -569,50 +555,49 @@
 <!-- ===== DATA SECTION ===== -->
 <section class="section" id="results">
   <div class="container">
-    <div class="section-label" data-en="The Data Doesn't Lie" data-es="Los Datos No Mienten">The Data Doesn't Lie</div>
-    <h2 data-en="Why SEO & AIO Are Non-Negotiable <br/>for Puerto Rico Business" data-es="Por Qué el SEO y AIO Son Esenciales <br/>para los Negocios en Puerto Rico">Why SEO &amp; AIO Are Non-Negotiable<br/>for Puerto Rico Business</h2>
+    <div class="section-label" data-en="The data" data-es="Los datos">The data</div>
+    <h2 data-en="Why SEO &amp; AIO matter <br/>for Puerto Rico business" data-es="Por qué el SEO y el AIO importan <br/>para los negocios en Puerto Rico">Why SEO &amp; AIO matter<br/>for Puerto Rico business</h2>
 
     <div class="highlight-box" style="margin-top:28px;">
-      <p data-en="<strong>Over 2.9 million people live in Puerto Rico.</strong> More than 87% of them search online before making a purchasing decision. If your business isn't showing up on page one — you simply don't exist to them. And now, with AI-powered search tools like ChatGPT, Perplexity, and Google's AI Overviews, the stakes are even higher." data-es="<strong>Más de 2.9 millones de personas viven en Puerto Rico.</strong> Más del 87% de ellos buscan en línea antes de tomar una decisión de compra. Si tu negocio no aparece en la primera página — simplemente no existes para ellos. Y ahora, con herramientas de búsqueda impulsadas por IA como ChatGPT, Perplexity y los Resúmenes de IA de Google, los riesgos son aún mayores."><strong>Over 2.9 million people live in Puerto Rico.</strong> More than 87% of them search online before making a purchasing decision. If your business isn't showing up on page one — you simply don't exist to them. And now, with AI-powered search tools like ChatGPT, Perplexity, and Google's AI Overviews, the stakes are even higher.</p>
+      <p data-en="<strong>3.23 million people live in Puerto Rico, and 88.9% of them use the internet.</strong> If your business does not show up when they search, in Spanish or English, they never see it. And as AI summaries appear above the results, being the business the answer names matters more than ever." data-es="<strong>En Puerto Rico viven 3.23 millones de personas y el 88.9% usa internet.</strong> Si tu negocio no aparece cuando buscan, en español o en inglés, nunca lo ven. Y como los resúmenes de IA aparecen encima de los resultados, que la respuesta mencione tu negocio importa más que nunca.">
+      <strong>3.23 million people live in Puerto Rico, and 88.9% of them use the internet.</strong> If your business does not show up when they search, in Spanish or English, they never see it. And as AI summaries appear above the results, being the business the answer names matters more than ever.</p>
     </div>
 
     <div class="grid-2" style="gap:40px; margin-top:40px;">
       <div class="chart-section">
-        <div class="section-label" data-en="ROI by Channel" data-es="ROI por Canal">ROI by Channel</div>
-        <h3 style="color:var(--pr-white); margin-bottom:4px;" data-en="Average ROI Comparison" data-es="Comparación de ROI Promedio">Average ROI Comparison</h3>
-        <p style="font-size:0.82rem; margin-bottom:0;" data-en="Industry averages across digital marketing channels" data-es="Promedios de la industria entre canales de marketing digital">Industry averages across digital marketing channels</p>
+        <div class="section-label" data-en="Search behavior" data-es="Comportamiento de búsqueda">Search behavior</div>
+        <h3 style="color:var(--pr-white); margin-bottom:4px;" data-en="Clicks drop when Google shows an AI summary" data-es="Los clics bajan cuando Google muestra un resumen de IA">Clicks drop when Google shows an AI summary</h3>
+        <p style="font-size:0.82rem; margin-bottom:0;" data-en="Share of Google visits with a click on a regular result (U.S. adults, 2025)" data-es="Porcentaje de visitas a Google con clic en un resultado normal (adultos de EE. UU., 2025)">Share of Google visits with a click on a regular result (U.S. adults, 2025)</p>
         <div class="bar-chart">
-          <div class="bar-row"><span class="bar-label" data-en="SEO (Organic)" data-es="SEO (Orgánico)">SEO (Organic)</span><div class="bar-track"><div class="bar-fill bar-seo" style="width:88%">8.2×</div></div></div>
-          <div class="bar-row"><span class="bar-label" data-en="AIO / AI Search" data-es="AIO / Búsqueda IA">AIO / AI Search</span><div class="bar-track"><div class="bar-fill bar-ai" style="width:75%">7.1×</div></div></div>
-          <div class="bar-row"><span class="bar-label" data-en="Email Marketing" data-es="Email Marketing">Email Marketing</span><div class="bar-track"><div class="bar-fill bar-ppc" style="width:58%">5.4×</div></div></div>
-          <div class="bar-row"><span class="bar-label" data-en="Paid Ads (PPC)" data-es="Anuncios Pagados">Paid Ads (PPC)</span><div class="bar-track"><div class="bar-fill bar-social" style="width:33%">2.8×</div></div></div>
-          <div class="bar-row"><span class="bar-label" data-en="Print / Billboard" data-es="Prensa / Vallas">Print / Billboard</span><div class="bar-track"><div class="bar-fill bar-print" style="width:12%">0.8×</div></div></div>
+          <div class="bar-row"><span class="bar-label" data-en="No AI summary" data-es="Sin resumen de IA">No AI summary</span><div class="bar-track"><div class="bar-fill bar-seo" style="width:75%">15%</div></div></div>
+          <div class="bar-row"><span class="bar-label" data-en="With AI summary" data-es="Con resumen de IA">With AI summary</span><div class="bar-track"><div class="bar-fill bar-ai" style="width:40%">8%</div></div></div>
+          <div class="bar-row"><span class="bar-label" data-en="Link inside summary" data-es="Enlace dentro del resumen">Link inside summary</span><div class="bar-track"><div class="bar-fill bar-ppc" style="width:5%">1%</div></div></div>
         </div>
-        <p style="font-size:0.75rem; margin-top:16px;" data-en="Sources: HubSpot Marketing Report, Search Engine Journal, BrightEdge Research 2024" data-es="Fuentes: HubSpot Marketing Report, Search Engine Journal, BrightEdge Research 2024">Sources: HubSpot Marketing Report, Search Engine Journal, BrightEdge Research 2024</p>
+        <p style="font-size:0.75rem; margin-top:16px;">Source: <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener" style="color:var(--pr-teal)">Pew Research Center, July 22, 2025</a> (900 U.S. adults, March 2025)</p>
       </div>
 
       <div class="chart-section">
-        <div class="section-label" data-en="Search Behavior Stats" data-es="Estadísticas de Comportamiento">Search Behavior Stats</div>
-        <h3 style="color:var(--pr-white); margin-bottom:4px;" data-en="Where Customers Find You" data-es="Dónde Te Encuentran los Clientes">Where Customers Find You</h3>
-        <p style="font-size:0.82rem; margin-bottom:0;" data-en="How searchers behave in 2024–2025" data-es="Cómo se comportan los buscadores en 2024–2025">How searchers behave in 2024–2025</p>
+        <div class="section-label" data-en="Puerto Rico online" data-es="Puerto Rico en línea">Puerto Rico online</div>
+        <h3 style="color:var(--pr-white); margin-bottom:4px;" data-en="Where your customers are" data-es="Dónde están tus clientes">Where your customers are</h3>
+        <p style="font-size:0.82rem; margin-bottom:0;" data-en="Connected, on social and on broadband" data-es="Conectados, en redes y con banda ancha">Connected, on social and on broadband</p>
         <div class="ring-charts">
           <div class="ring-item">
             <svg class="ring-svg" viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="45"/><circle class="ring-fill" cx="50" cy="50" r="45" stroke="#00A99D" style="--ring-offset:31"/></svg>
-            <span class="ring-label">89%</span>
-            <span class="ring-desc" data-en="clicks go to top 5 results" data-es="clics van al top 5">clicks go to top 5 results</span>
+            <span class="ring-label">88.9%</span>
+            <span class="ring-desc" data-en="use the internet" data-es="usan internet">use the internet</span>
           </div>
           <div class="ring-item">
-            <svg class="ring-svg" viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="45"/><circle class="ring-fill" cx="50" cy="50" r="45" stroke="#F4A900" style="--ring-offset:99"/></svg>
-            <span class="ring-label">65%</span>
-            <span class="ring-desc" data-en="use AI search weekly" data-es="usan búsqueda IA semanal">use AI search weekly</span>
+            <svg class="ring-svg" viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="45"/><circle class="ring-fill" cx="50" cy="50" r="45" stroke="#F4A900" style="--ring-offset:69"/></svg>
+            <span class="ring-label">75.5%</span>
+            <span class="ring-desc" data-en="social media identities" data-es="identidades en redes">social media identities</span>
           </div>
           <div class="ring-item">
-            <svg class="ring-svg" viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="45"/><circle class="ring-fill" cx="50" cy="50" r="45" stroke="#CE1126" style="--ring-offset:170"/></svg>
-            <span class="ring-label">40%</span>
-            <span class="ring-desc" data-en="never click to page 2" data-es="nunca van a página 2">never click to page 2</span>
+            <svg class="ring-svg" viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="45"/><circle class="ring-fill" cx="50" cy="50" r="45" stroke="#CE1126" style="--ring-offset:66"/></svg>
+            <span class="ring-label">76.7%</span>
+            <span class="ring-desc" data-en="of households have broadband" data-es="de los hogares tienen banda ancha">of households have broadband</span>
           </div>
         </div>
-        <p style="font-size:0.75rem; margin-top:16px;" data-en="Sources: Backlinko CTR Study, SparkToro AI Search Report 2024, Ahrefs Data" data-es="Fuentes: Backlinko CTR Study, SparkToro AI Search Report 2024, Ahrefs Data">Sources: Backlinko CTR Study, SparkToro AI Search Report 2024, Ahrefs Data</p>
+        <p style="font-size:0.75rem; margin-top:16px;">Sources: <a href="https://datareportal.com/reports/digital-2026-puerto-rico" target="_blank" rel="noopener" style="color:var(--pr-teal)">DataReportal, Oct 2025</a>; <a href="https://census.gov/library/stories/2025/05/puerto-rico-community-survey.html" target="_blank" rel="noopener" style="color:var(--pr-teal)">U.S. Census Bureau, 2019-2023 ACS</a></p>
       </div>
     </div>
   </div>
@@ -808,6 +793,22 @@
 
 <div class="divider"></div>
 
+<!-- ===== GUIDES ===== -->
+<section class="section" id="guides">
+  <div class="container">
+    <div class="section-label" data-en="Guides" data-es="Guías">Guides</div>
+    <h2 data-en="Puerto Rico visibility, explained" data-es="La visibilidad en Puerto Rico, explicada">Puerto Rico visibility, explained</h2>
+    <div class="grid-3" style="margin-top:32px;">
+      <a class="card" href="/hospitality-seo-puerto-rico/" style="text-decoration:none"><div class="card-icon icon-red">&#127976;</div><h3>Hotel, villa &amp; tour SEO</h3><p style="margin-top:12px;">How Puerto Rico lodging and tour businesses win direct bookings from record tourism demand.</p></a>
+      <a class="card" href="/blog/ai-search-puerto-rico-businesses/" style="text-decoration:none"><div class="card-icon icon-gold">&#129302;</div><h3>AI search, WhatsApp &amp; bilingual search</h3><p style="margin-top:12px;">Will ChatGPT and Google AI Mode recommend your business, in Spanish and in English?</p></a>
+      <a class="card" href="/blog/act-60-marketing-puerto-rico/" style="text-decoration:none"><div class="card-icon icon-teal">&#127964;</div><h3>Marketing to Act 60 relocators</h3><p style="margin-top:12px;">How businesses serving newcomers and export firms get found, with the 2026 rule changes.</p></a>
+      <a class="card" href="/blog/spanish-or-english-keywords-puerto-rico/" style="text-decoration:none"><div class="card-icon icon-blue">&#9997;</div><h3>Spanish or English keywords?</h3><p style="margin-top:12px;">Which language should lead, and how to set up hreflang for es-PR and en-PR.</p></a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
 <!-- ===== CONTACT FORM ===== -->
 <section class="section" id="contact">
   <div class="container">
@@ -815,27 +816,23 @@
     <h2 data-en="Ready to Get Found in Puerto Rico?" data-es="¿Listo para que te encuentren en Puerto Rico?">Ready to Get Found in Puerto Rico?</h2>
     <p style="max-width:560px; margin-top:12px; margin-bottom:40px;" data-en="Tell us about your business. We'll review your current online presence and come back with a clear picture of what's possible — at no charge, no pressure." data-es="Cuéntanos sobre tu negocio. Revisaremos tu presencia en línea actual y te diremos claramente qué es posible — sin cargo, sin presión.">Tell us about your business. We'll review your current online presence and come back with a clear picture of what's possible — at no charge, no pressure.</p>
 
-    <div class="form-section">
-      <div id="form-success" class="form-success">
-        <div style="font-size:2.5rem; margin-bottom:12px;">🇵🇷</div>
+    <div class="form-section" data-lead-box>
+      <div id="form-success" class="form-success" data-lead-ok hidden>
+        <div style="font-size:2.5rem; margin-bottom:12px;">&#127477;&#127479;</div>
         <span data-en="¡Excelente! We got your message." data-es="¡Excelente! Recibimos tu mensaje.">¡Excelente! We got your message.</span><br/>
         <span style="font-size:1rem; font-weight:400; color:var(--pr-muted);" data-en="We'll review your site and be in touch within 1 business day." data-es="Revisaremos tu sitio y te contactaremos dentro de 1 día hábil.">We'll review your site and be in touch within 1 business day.</span>
       </div>
 
-      <form id="contact-form" novalidate data-fs data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">
-<input type="hidden" name="_subject" value="New lead — puertorico-seo.com">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-        <div class="honey-trap" aria-hidden="true"><label>Leave this empty</label><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
-        <input type="hidden" name="_form_loaded" id="form_loaded_time">
-
+      <form id="contact-form" data-lead>
+        <input type="hidden" name="js_check" class="js-check"><input type="hidden" name="_t">
+        <div class="honey-trap" aria-hidden="true"><label>Leave this empty</label><input type="text" name="_honey" tabindex="-1" autocomplete="off"><input type="text" name="winnie" tabindex="-1" autocomplete="off"></div>
         <div class="form-grid">
-          <div class="form-group"><label for="fname" data-en="First Name *" data-es="Nombre *">First Name *</label><input type="text" id="fname" name="first_name" required autocomplete="given-name"></div>
-          <div class="form-group"><label for="lname" data-en="Last Name *" data-es="Apellido *">Last Name *</label><input type="text" id="lname" name="last_name" required autocomplete="family-name"></div>
+          <div class="form-group"><label for="fname" data-en="Name *" data-es="Nombre *">Name *</label><input type="text" id="fname" name="name" required autocomplete="name"></div>
+          <div class="form-group"><label for="phone" data-en="Phone or WhatsApp *" data-es="Teléfono o WhatsApp *">Phone or WhatsApp *</label><input type="tel" id="phone" name="phone" required autocomplete="tel"></div>
           <div class="form-group"><label for="email" data-en="Business Email *" data-es="Correo Empresarial *">Business Email *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
           <div class="form-group"><label for="biz" data-en="Business Name *" data-es="Nombre del Negocio *">Business Name *</label><input type="text" id="biz" name="business_name" required></div>
           <div class="form-group"><label for="city" data-en="City / Municipio" data-es="Ciudad / Municipio">City / Municipio</label><input type="text" id="city" name="city" placeholder="San Juan, Ponce, Caguas..."></div>
-          <div class="form-group"><label for="website" data-en="Current Website (if any)" data-es="Sitio Web Actual (si tienes)">Current Website (if any)</label><input type="url" id="website" name="website" placeholder="https://minegocio.com"></div>
+          <div class="form-group"><label for="website" data-en="Current Website (if any)" data-es="Sitio Web Actual (si tienes)">Current Website (if any)</label><input type="text" id="website" name="website" placeholder="minegocio.com"></div>
           <div class="form-group">
             <label for="service" data-en="Service Interested In" data-es="Servicio de Interés">Service Interested In</label>
             <select id="service" name="service_interest">
@@ -844,12 +841,13 @@
               <option value="aio">AIO (AI Search Optimization)</option>
               <option value="geo">GEO (Generative Engine Optimization)</option>
               <option value="local">Local SEO Puerto Rico</option>
+              <option value="hospitality">Hotel, villa and tour SEO</option>
               <option value="content">Bilingual Content Strategy</option>
               <option value="full">Full-Service Package</option>
               <option value="audit">Free SEO Audit Only</option>
             </select>
           </div>
-          <div class="form-group full"><label for="message" data-en="Tell us about your business & goals" data-es="Cuéntanos sobre tu negocio y objetivos">Tell us about your business &amp; goals</label><textarea id="message" name="message" placeholder="Tell us about your business, your customers, and what you want to achieve."></textarea></div>
+          <div class="form-group full"><label for="message" data-en="Tell us about your business & goals" data-es="Cuéntanos sobre tu negocio y objetivos">Tell us about your business &amp; goals</label><textarea id="message" name="message" required placeholder="Tell us about your business, your customers, and what you want to achieve."></textarea></div>
         </div>
 
         <div style="margin-top:24px; text-align:center;">
@@ -857,7 +855,9 @@
             <span data-en="Send My Free Audit Request" data-es="Enviar Mi Solicitud de Auditoría Gratis">Send My Free Audit Request</span>
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           </button>
+          <p style="margin-top:14px"><a href="tel:+18004818638" style="color:var(--pr-teal)">Or call 1-800-481-8638</a></p>
         </div>
+        <p data-lead-err hidden role="alert" style="margin-top:14px;padding:10px 12px;border-radius:8px;background:rgba(206,17,38,.15);color:#ffb3bd;font-weight:600"></p>
         <p class="form-note" data-en="No spam. No pressure. Just a real conversation about your business." data-es="Sin spam. Sin presión. Solo una conversación real sobre tu negocio.">No spam. No pressure. Just a real conversation about your business.</p>
       </form>
     </div>
@@ -870,7 +870,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand-name">puertorico-<span style="color:var(--pr-red)">seo</span>.com</div>
-        <p class="footer-tagline" data-en="Puerto Rico's specialist in SEO, AI Optimization, and Generative Engine Optimization. Part of the Eye To Ad Media network." data-es="Especialista de Puerto Rico en SEO, Optimización de IA y Optimización de Motores Generativos. Parte de la red Eye To Ad Media.">Puerto Rico's specialist in SEO, AI Optimization, and Generative Engine Optimization. Part of the Eye To Ad Media network.</p>
+        <p class="footer-tagline" data-en="SEO, AI Optimization, and Generative Engine Optimization for Puerto Rico businesses. Headquartered in Denver, growing businesses worldwide." data-es="SEO, optimización de IA y optimización de motores generativos para negocios de Puerto Rico. Con sede en Denver, haciendo crecer negocios en todo el mundo.">SEO, AI Optimization, and Generative Engine Optimization for Puerto Rico businesses. Headquartered in Denver, growing businesses worldwide.</p>
         <div style="margin-top:20px; display:flex; gap:12px;">
           <span style="font-size:1.4rem;">🇵🇷</span>
           <span style="font-size:0.8rem; color:var(--pr-muted); align-self:center;" data-en="Serving all 78 municipios" data-es="Sirviendo los 78 municipios">Serving all 78 municipios</span>
@@ -884,6 +884,7 @@
           <li><a href="#why-aio">Generative Engine Optimization</a></li>
           <li><a href="#services">Local SEO</a></li>
           <li><a href="#services">Bilingual Content</a></li>
+          <li><a href="/hospitality-seo-puerto-rico/">Hotel, Villa &amp; Tour SEO</a></li>
         </ul>
       </div>
       <div>
@@ -903,7 +904,7 @@
       </div>
     </div>
 
-    <p style="margin:0 0 18px;color:var(--pr-muted);font-size:.95rem">New guide: <a href="/blog/spanish-or-english-keywords-puerto-rico/" style="color:var(--pr-teal)">Spanish or English keywords for a Puerto Rico website?</a></p>
+    <p style="margin:0 0 18px;color:var(--pr-muted);font-size:.95rem">Guides: <a href="/blog/ai-search-puerto-rico-businesses/" style="color:var(--pr-teal)">AI search for Puerto Rico businesses</a> &middot; <a href="/blog/act-60-marketing-puerto-rico/" style="color:var(--pr-teal)">Marketing to Act 60 relocators</a> &middot; <a href="/blog/spanish-or-english-keywords-puerto-rico/" style="color:var(--pr-teal)">Spanish or English keywords?</a></p>
     <div class="footer-bottom">
       <span>© <span id="footer-year"></span> puertorico-seo.com &nbsp;·&nbsp; <a href="https://www.eyetoad.com" target="_blank" rel="nofollow noopener noreferrer" style="color:var(--pr-muted);text-decoration:none;transition:color 0.2s" onmouseover="this.style.color='var(--pr-teal)'" onmouseout="this.style.color='var(--pr-muted)'">Digital Marketing by Eye To Ad Media</a> &nbsp;·&nbsp; <span data-en="All rights reserved" data-es="Todos los derechos reservados">All rights reserved</span></span>
       <span>Puerto Rico · La Isla del Encanto</span>
@@ -917,14 +918,14 @@ let currentLang = localStorage.getItem('prSeoLang') || 'en';
 
 const faqData = {
   en: [
-    { q: "What is SEO and why does it matter for my Puerto Rico business?", a: "SEO — Search Engine Optimization — is the process of making your website show up when people search for what you sell. If someone in Ponce searches 'best plumber near me' and you don't appear in the top results, that customer calls your competitor. In Puerto Rico, where over 87% of purchasing decisions start with an online search, ranking on page one isn't optional — it's how you get customers consistently without paying for every click." },
+    { q: "What is SEO and why does it matter for my Puerto Rico business?", a: "SEO — Search Engine Optimization — is the process of making your website show up when people search for what you sell. If someone in Ponce searches 'best plumber near me' and you don't appear in the top results, that customer calls your competitor. In Puerto Rico, where 88.9% of residents use the internet, ranking on page one is how you get customers consistently without paying for every click." },
     { q: "What is AIO (AI Optimization) and how is it different from traditional SEO?", a: "Traditional SEO gets you ranked on Google's standard search results. AIO — AI Optimization — takes it further. Google now shows AI-generated summaries at the top of many searches. ChatGPT recommends businesses by name. Perplexity pulls citations from authority sources. AIO ensures your Puerto Rico business is included in those AI-generated answers, not just the organic links below them." },
     { q: "What is Generative Engine Optimization (GEO)?", a: "GEO is the process of structuring your website, content, and schema specifically so that AI tools — like ChatGPT, Google Gemini, Perplexity, and Copilot — cite your business as the authoritative answer when someone asks about your services. Think of it as being the business that AI recommends when someone asks 'who is the best contractor in San Juan?' GEO positions you as that answer." },
     { q: "How long does SEO take to show results in Puerto Rico?", a: "Honest answer: it depends on where you're starting from. Most businesses begin seeing meaningful movement in organic rankings within 3 to 6 months. Local SEO improvements — like Google Business Profile optimization and local citations — can produce visible results in 4 to 8 weeks. Building competitive authority for high-value keywords takes longer, typically 6 to 12 months. Unlike paid ads that stop the moment you pause spending, SEO compounds over time." },
     { q: "Do you handle both English and Spanish SEO?", a: "Yes, and this is one of our core advantages. Puerto Rico is a bilingual market. Customers search in Spanish, English, and Spanglish — sometimes in the same session. We build fully bilingual SEO strategies that capture both language audiences, including hreflang implementation, bilingual content creation, and separate keyword research for each language." },
     { q: "What industries do you serve in Puerto Rico?", a: "We've worked with tourism and hospitality, legal firms, healthcare providers, contractors and construction, restaurants, real estate, financial services, retail and e-commerce, tech startups, and professional services of all kinds. If your customers search online before they buy or call — SEO and AIO can move the needle for your business." },
     { q: "What is a Google Business Profile and why does local SEO depend on it?", a: "Google Business Profile (formerly Google My Business) is the listing that appears on Google Maps and in the local 'map pack' above organic results. It shows your hours, location, reviews, and photos. For local businesses, it's often the first thing a potential customer sees. A properly optimized GBP is foundational to local SEO in Puerto Rico." },
-    { q: "Is SEO worth the investment for a small business in Puerto Rico?", a: "For most small businesses, SEO provides the highest long-term ROI of any marketing channel — typically 6 to 10 times the return on investment compared to paid advertising, with results that compound over time. In a market like Puerto Rico where many competitors haven't yet invested seriously in SEO, the opportunity to establish first-mover advantage is significant." },
+    { q: "Is SEO worth the investment for a small business in Puerto Rico?", a: "For most small businesses, SEO provides a strong long-term return — with results that compound over time, unlike paid ads that stop when the budget does. In a market like Puerto Rico where many competitors haven't yet invested seriously in SEO, the opportunity to establish first-mover advantage is significant." },
     { q: "Can you help my business appear in ChatGPT and Perplexity results?", a: "That's exactly what our AIO and GEO services are designed for. We implement structured data, build E-E-A-T authority signals, create answer-optimized content, and structure your site architecture so AI systems recognize you as an authoritative source. You earn those citations through genuine authority and optimal content structure." },
     { q: "What does a free SEO audit include?", a: "Our free audit covers: your current keyword rankings; technical site health issues; your Google Business Profile status; a review of your current content quality and structure; an initial competitive landscape analysis; and a summary of the highest-impact opportunities for your specific business and market — with no obligation." },
     { q: "Do you offer bilingual content creation for both English and Spanish?", a: "Yes. We create fully original, human-quality content in both English and Spanish, tailored to your brand voice and optimized for SEO in each language. Puerto Rican Spanish has its own character and vocabulary — we write for real Puerto Rican audiences, not for generic Spanish speakers." },
@@ -942,14 +943,14 @@ const faqData = {
     { q: "How do I get started?", a: "Fill out the contact form on this page and tell us about your business. We'll review your website, your current rankings, and your market. Then we'll schedule a call to walk you through what we found and what we'd recommend. No jargon, no hard sell. Just a clear conversation about your business." },
   ],
   es: [
-    { q: "¿Qué es el SEO y por qué importa para mi negocio en Puerto Rico?", a: "El SEO — Optimización de Motores de Búsqueda — es el proceso de hacer que tu sitio web aparezca cuando la gente busca lo que vendes. Si alguien en Ponce busca 'mejor plomero cerca de mí' y no apareces en los primeros resultados, ese cliente llama a tu competidor. En Puerto Rico, donde más del 87% de las decisiones de compra comienzan con una búsqueda en línea, aparecer en la primera página es como obtienes clientes de manera consistente." },
+    { q: "¿Qué es el SEO y por qué importa para mi negocio en Puerto Rico?", a: "El SEO — Optimización de Motores de Búsqueda — es el proceso de hacer que tu sitio web aparezca cuando la gente busca lo que vendes. Si alguien en Ponce busca 'mejor plomero cerca de mí' y no apareces en los primeros resultados, ese cliente llama a tu competidor. En Puerto Rico, donde el 88.9% de los residentes usa internet, aparecer en la primera página es como obtienes clientes de manera consistente." },
     { q: "¿Qué es AIO (Optimización de IA) y cómo se diferencia del SEO tradicional?", a: "El SEO tradicional te posiciona en los resultados estándar de búsqueda de Google. El AIO va más lejos. Google ahora muestra resúmenes generados por IA en la parte superior de muchas búsquedas. ChatGPT recomienda negocios por nombre. Perplexity extrae citaciones de fuentes de autoridad. El AIO asegura que tu negocio en Puerto Rico esté incluido en esas respuestas generadas por IA." },
     { q: "¿Qué es la Optimización de Motores Generativos (GEO)?", a: "El GEO es el proceso de estructurar tu sitio web, contenido y esquema para que las herramientas de IA — como ChatGPT, Google Gemini, Perplexity y Copilot — citen tu negocio como la respuesta autorizada cuando alguien pregunta sobre tus servicios." },
     { q: "¿Cuánto tiempo toma el SEO para mostrar resultados en Puerto Rico?", a: "La mayoría de los negocios comienzan a ver movimiento significativo en los rankings orgánicos dentro de 3 a 6 meses. Las mejoras de SEO local pueden producir resultados visibles en 4 a 8 semanas. Construir autoridad competitiva para palabras clave de alto valor toma de 6 a 12 meses." },
     { q: "¿Manejan SEO tanto en inglés como en español?", a: "Sí, y esta es una de nuestras ventajas principales. Puerto Rico es un mercado bilingüe. Los clientes buscan en español, inglés y Spanglish. Construimos estrategias de SEO completamente bilingües que capturan ambas audiencias, incluyendo implementación de hreflang y creación de contenido bilingüe." },
     { q: "¿Qué industrias sirven en Puerto Rico?", a: "Hemos trabajado con turismo y hospitalidad, firmas legales, proveedores de atención médica, contratistas, restaurantes, bienes raíces, servicios financieros, comercio electrónico, startups tecnológicas y servicios profesionales de todo tipo." },
     { q: "¿Qué es el Perfil de Negocio de Google y por qué depende el SEO local de él?", a: "El Perfil de Negocio de Google es la lista que aparece en Google Maps y en el 'paquete de mapas' local por encima de los resultados orgánicos. Para los negocios locales, a menudo es lo primero que ve un cliente potencial. Un GBP correctamente optimizado es fundamental para el SEO local en Puerto Rico." },
-    { q: "¿Vale la pena el SEO para un pequeño negocio en Puerto Rico?", a: "Para la mayoría de los pequeños negocios, el SEO proporciona el mayor ROI a largo plazo — típicamente 6 a 10 veces el retorno de la inversión en comparación con la publicidad pagada, con resultados que se acumulan con el tiempo." },
+    { q: "¿Vale la pena el SEO para un pequeño negocio en Puerto Rico?", a: "Para la mayoría de los pequeños negocios, el SEO ofrece un retorno sólido a largo plazo, con resultados que se acumulan con el tiempo, a diferencia de los anuncios pagados que se detienen cuando se acaba el presupuesto." },
     { q: "¿Pueden ayudarme a aparecer en resultados de ChatGPT y Perplexity?", a: "Para eso exactamente están diseñados nuestros servicios de AIO y GEO. Implementamos datos estructurados, construimos señales de autoridad E-E-A-T y creamos contenido optimizado para respuestas para que los sistemas de IA te reconozcan como una fuente autorizada." },
     { q: "¿Qué incluye una auditoría SEO gratuita?", a: "Nuestra auditoría gratuita cubre: tus rankings actuales, problemas técnicos del sitio, estado de tu Perfil de Negocio de Google, revisión de contenido, análisis competitivo y un resumen de las oportunidades de mayor impacto — sin obligación." },
     { q: "¿Ofrecen creación de contenido bilingüe?", a: "Sí. Creamos contenido completamente original en inglés y español, adaptado a la voz de tu marca y optimizado para SEO en cada idioma. El español puertorriqueño tiene su propio carácter — escribimos para audiencias puertorriqueñas reales." },
@@ -1016,14 +1017,8 @@ function setLang(lang) {
   renderFAQ(lang);
 }
 
-document.getElementById('form_loaded_time').value = Date.now();
 
-/* contact form submit is handled by the FormSubmit AJAX script at the end of the page */
 
-function showSuccess() {
-  document.getElementById('contact-form').style.display = 'none';
-  document.getElementById('form-success').style.display = 'block';
-}
 
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('footer-year').textContent = new Date().getFullYear();
@@ -1034,7 +1029,6 @@ document.addEventListener('DOMContentLoaded', () => {
     entries.forEach(entry => { if (entry.isIntersecting) entry.target.style.animationPlayState = 'running'; });
   }, { threshold: 0.3 });
   bars.forEach(bar => { bar.style.animationPlayState = 'paused'; observer.observe(bar); });
-  if (new URLSearchParams(window.location.search).get('sent') === 'true') showSuccess();
 });
 </script>
 
@@ -1048,7 +1042,6 @@ document.addEventListener('DOMContentLoaded', () => {
   "alternateName": "Eye To Ad Media Puerto Rico",
   "description": "Puerto Rico's specialist SEO, AI Optimization, and Generative Engine Optimization agency. Bilingual digital marketing serving all 78 municipios.",
   "url": "https://puertorico-seo.com",
-  "email": "sales@eyetoad.com",
   "areaServed": {
     "@type": "State",
     "name": "Puerto Rico",
@@ -1079,7 +1072,7 @@ document.addEventListener('DOMContentLoaded', () => {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"What is SEO and why does it matter for my Puerto Rico business?","acceptedAnswer":{"@type":"Answer","text":"SEO is the process of making your website show up when people search for what you sell. In Puerto Rico, where over 87% of purchasing decisions start with an online search, ranking on page one is how you get customers consistently without paying for every click."}},
+    {"@type":"Question","name":"What is SEO and why does it matter for my Puerto Rico business?","acceptedAnswer":{"@type":"Answer","text":"SEO is the process of making your website show up when people search for what you sell. In Puerto Rico, where 88.9% of residents use the internet, ranking on page one is how you get customers consistently without paying for every click."}},
     {"@type":"Question","name":"What is AIO (AI Optimization) and how is it different from traditional SEO?","acceptedAnswer":{"@type":"Answer","text":"AIO ensures your Puerto Rico business is included in AI-generated search answers on Google, ChatGPT, and Perplexity, not just organic links. It is an additional layer of visibility beyond traditional SEO."}},
     {"@type":"Question","name":"What is Generative Engine Optimization (GEO)?","acceptedAnswer":{"@type":"Answer","text":"GEO is the process of structuring your website, content, and schema so that AI tools like ChatGPT, Perplexity, and Gemini cite your business as the authoritative answer when someone asks about your services in Puerto Rico."}},
     {"@type":"Question","name":"How long does SEO take to show results in Puerto Rico?","acceptedAnswer":{"@type":"Answer","text":"Most businesses see meaningful movement in organic rankings within 3 to 6 months. Local SEO improvements can show results in 4 to 8 weeks. High-value keyword authority typically builds over 6 to 12 months."}},
@@ -1122,43 +1115,9 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 </script>
 
-<script>
-/* Lead forms: FormSubmit AJAX, address assembled at runtime */
-(function(){
-  var T0=Date.now(), D=document;
-  function ad(el){try{return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}catch(x){return '';}}
-  function es(){var l=(D.documentElement.getAttribute('lang')||'en').toLowerCase();return l.indexOf('es')===0;}
-  var M={en:{wait:'Give the form a moment, then send again.',req:'Please fill in the required fields.',sending:'Sending…',ok:'Sent. We’ll get back to you shortly.',err:'That did not go through. Please call 1-800-481-8638.'},
-         es:{wait:'Dale un momento al formulario y envíalo de nuevo.',req:'Por favor completa los campos requeridos.',sending:'Enviando…',ok:'Enviado. Te responderemos pronto.',err:'No se pudo enviar. Por favor llama al 1-800-481-8638.'}};
-  function t(k){return (es()?M.es:M.en)[k];}
-  D.addEventListener('click',function(ev){
-    var a=ev.target&&ev.target.closest?ev.target.closest('a.eml'):null; if(!a)return;
-    var m=ad(a); if(!m)return; ev.preventDefault();
-    window.location.href='mai'+'lto:'+m+(a.getAttribute('data-q')||'');
-  });
-  Array.prototype.forEach.call(D.querySelectorAll('form[data-fs]'),function(f){
-    var st=f.querySelector('.fs-status');
-    if(!st){st=D.createElement('p');st.className='fs-status';st.setAttribute('role','status');st.setAttribute('aria-live','polite');st.style.cssText='margin:10px 0 0;font-weight:600;font-size:.95rem';f.appendChild(st);}
-    function say(k,good){st.textContent=t(k);st.style.color=good?'#15803d':'#b91c1c';}
-    var busy=false;
-    f.addEventListener('submit',function(e){
-      e.preventDefault(); e.stopImmediatePropagation();
-      if(busy)return;
-      var hp=f.querySelector('[name="_honey"]'); if(hp&&hp.value)return;
-      if(Date.now()-T0<3500){say('wait');return;}
-      if(!f.checkValidity()){if(f.reportValidity)f.reportValidity();say('req');return;}
-      var to=ad(f); if(!to){say('err');return;}
-      var b=f.querySelector('[type="submit"]'); busy=true; if(b)b.disabled=true;
-      st.textContent=t('sending'); st.style.color='';
-      fetch('https://formsubmit.co/ajax/'+to,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
-        .then(function(r){return r.json().catch(function(){return {};});})
-        .then(function(j){if(j&&String(j.success)==='true'){say('ok',true);f.reset();}else{say('err');}})
-        .catch(function(){say('err');})
-        .then(function(){busy=false;if(b)b.disabled=false;});
-    },true);
-  });
-})();
-</script>
+<script src="/assets/lead.js" defer></script>
 <script>(function(){var b=document.querySelector('.pr-menu'),bar=document.querySelector('.lang-bar'),ul=document.getElementById('prNav');if(!b||!bar||!ul)return;function set(o){bar.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!bar.classList.contains('open'))});ul.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)})})();</script>
+<style>.et-heart{display:flex;justify-content:center;align-items:center;gap:8px;padding:12px 12px 18px;font-size:.85rem;background:#0D1117;color:#8B9BB4}.et-heart a{color:#cfd8e6;text-decoration:none}.et-heart a:hover{text-decoration:underline}.et-h{color:#ff2d55;font-size:1.05rem;display:inline-block;animation:etbeat 1.4s ease-in-out infinite}@keyframes etbeat{0%,100%{transform:scale(1)}20%{transform:scale(1.28)}40%{transform:scale(1)}60%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.et-h{animation:none}}</style>
+<div class="et-heart"><span class="et-h" aria-hidden="true">&#10084;</span><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></div>
 </body>
 </html>
