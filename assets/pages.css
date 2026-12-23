@@ -57,7 +57,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 p { color: var(--pr-muted); font-size: 1.05rem; }
 p strong { color: var(--pr-text); }
 .text-gradient {
-background: linear-gradient(135deg, var(--pr-gold) 0%, var(--pr-red) 50%, var(--pr-blue) 100%);
+background: linear-gradient(135deg, #F4A900 0%, #ff5a6e 100%);
 -webkit-background-clip: text;
 -webkit-text-fill-color: transparent;
 background-clip: text;
