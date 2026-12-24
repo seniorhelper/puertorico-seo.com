@@ -483,7 +483,12 @@ body.lt{background:#0D1117}
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 
 <style>.lang-toggle a.lang-btn{text-decoration:none}@media(max-width:900px){.lang-toggle .lang-btn{padding:6px 12px}}</style>
-<style>.nav-links a{white-space:nowrap}@media(min-width:901px) and (max-width:1200px){.lang-logo{font-size:1.2rem}.nav-links{gap:14px}.nav-links a{font-size:.82rem}}@media(max-width:900px){.lang-toggle .lang-btn{padding:6px 9px}}@media(max-width:350px){.lang-logo{font-size:.92rem}}</style>
+<style>.nav-links a{white-space:nowrap}@media(min-width:901px) and (max-width:1200px){.lang-logo{font-size:1.2rem}.nav-links{gap:14px}.nav-links a{font-size:.82rem}}@media(max-width:900px){.lang-toggle .lang-btn{padding:6px 9px}}@media(max-width:350px){.lang-logo{font-size:.92rem}}footer span[style*="--pr-red"],nav span[style*="--pr-red"],a span[style*="--pr-red"]{color:#ff5a6a!important}</style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body class="lt">
 
@@ -558,7 +563,7 @@ body.lt{background:#0D1117}
 <div class="fld"><label for="m-act60">Your business</label><textarea id="m-act60" name="message" rows="3" required placeholder="Business, town, and who you serve"></textarea></div>
 <button class="sub" type="submit">Send</button> <a href="tel:+18004818638" style="margin-left:10px">or call 1-800-481-8638</a>
 <p data-lead-err hidden role="alert"></p>
-</form></div>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form></div>
 <h2>Sources</h2>
 <ol class="src">
 <li><a href="https://files.gao.gov/reports/GAO-26-107225/index.html" target="_blank" rel="noopener">U.S. GAO: Puerto Rico Tax Incentives, GAO-26-107225</a> (published Dec 8, 2025)</li>
@@ -577,6 +582,7 @@ body.lt{background:#0D1117}
     </div>
     <div class="footer-bottom"><span>&copy; <span id="footer-year">2026</span> puertorico-seo.com &middot; <a href="https://www.eyetoad.com/" target="_blank" rel="noopener" style="color:#a9b7cc">Digital Marketing by Eye To Ad Media</a></span><span>Puerto Rico &middot; La Isla del Encanto</span></div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <div class="et-heart"><span class="et-h" aria-hidden="true">&#10084;</span><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></div>
 <script>(function(){var els=document.querySelectorAll('.cu');if(!els.length)return;var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;function fmt(n,d){return d?n.toFixed(d):Math.round(n).toLocaleString('en-US');}function run(el){var to=parseFloat(el.getAttribute('data-to')),d=+(el.getAttribute('data-d')||0),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';if(rm){el.textContent=pre+fmt(to,d)+suf;return;}var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1200);var e=1-Math.pow(1-p,3);el.textContent=pre+fmt(to*e,d)+suf;if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}if(!('IntersectionObserver' in window)){return;}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target);}});},{threshold:.4});els.forEach(function(el){io.observe(el);});})();</script>
